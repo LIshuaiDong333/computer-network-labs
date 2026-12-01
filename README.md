@@ -2,6 +2,16 @@
 
 A teaching network stack in C, with ARP, Ethernet, IPv4, ICMP, UDP, TCP, and example servers.
 
+## Follow a packet up the stack
+
+| Start here | What to look for |
+| --- | --- |
+| [Ethernet frame](./net-lab/src/ethernet.c) | Start with the link-layer frame. |
+| [IPv4 packet](./net-lab/src/ip.c) | Follow how the network layer handles the packet. |
+| [UDP datagram](./net-lab/src/udp.c) | Continue to the transport layer, then explore the example servers. |
+
+## Repository layout
+
 - `net-lab/src`, `net-lab/include`: protocol implementations and headers.
 - `net-lab/app`: UDP, TCP, and HTTP server examples.
 - `net-lab/app/resource`: example web pages and reviewed campus image fixtures.
@@ -11,6 +21,6 @@ The project includes CMake and Makefile build definitions. Install a compatible 
 
 ## Publication scope
 
-This is a reviewed export of local coursework. Word/PDF reports, archives, credentials, personal submission names, build output, and old Git history are excluded. Original source bytes and encodings are preserved except for the anonymous CSAPP identity placeholders. Upstream attribution and license files are retained where supplied.
+This is a reviewed export of local coursework. Word/PDF reports, archives, credentials, personal submission names, build output, and old Git history are excluded. Upstream attribution and license files are retained where supplied.
 
 The root `.gitignore` uses an explicit file allowlist. Review new files for personal information before adding them. Some experiments depend on their original course framework or external development tools.
